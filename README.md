@@ -2,6 +2,8 @@
 
 A random table maker for table top roleplaying games. Input your entries and it will figure out which die or dice combination would fit best for rolling on it.
 
+![Netlify Status](https://api.netlify.com/api/v1/badges/2273f35c-4ed4-418d-8ec5-206335e4af0b/deploy-status)
+
 ## ✨ Features
 
 - 🎲 Supports typical polyhedral dice; d2 (coin), d4, d6, d8, d10, d12, d20, and d100
